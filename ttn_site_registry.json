@@ -84,6 +84,10 @@
       "composer_key": "adam de la halle",
       "published": "2026-07-12"
     },
+    "adam-haczewski": {
+      "composer_key": "adam haczewski",
+      "published": "2026-11-29"
+    },
     "adam-jarzebski": {
       "composer_key": "adam jarzebski",
       "published": "2026-07-12"
@@ -60350,6 +60354,11 @@
       "published": "2026-07-12",
       "work_key": "d in symphony"
     },
+    "haczewski:symphony-in-d-major-2": {
+      "composer_key": "adam haczewski",
+      "published": "2026-11-29",
+      "work_key": "d in symphony"
+    },
     "haczewski:symphony-in-g": {
       "composer_key": "antoni haczewski",
       "entity_id": 1311,
@@ -67282,6 +67291,11 @@
       "entity_id": 18473,
       "published": "2026-07-12",
       "work_key": "and and cloud for light orchestra sho"
+    },
+    "hosokawa:embrace-light-and-shadow-for-organ": {
+      "composer_key": "toshio hosokawa",
+      "published": "2026-11-29",
+      "work_key": "and and embrace for light orchestra organ shadow"
     },
     "hosokawa:nacht-schlaf-from-singing-garden-in": {
       "composer_key": "toshio hosokawa",
@@ -102956,6 +102970,11 @@
       "published": "2026-07-12",
       "work_key": "138 8 excerpts from geistliche gesange op"
     },
+    "reger:fantasia-and-fugue-135b": {
+      "composer_key": "max reger",
+      "published": "2026-11-29",
+      "work_key": "135b and fantasia fugue"
+    },
     "reger:fantasy-for-organ-on-the-choral": {
       "composer_key": "max reger",
       "entity_id": 14937,
@@ -121322,6 +121341,11 @@
       "entity_id": 12601,
       "published": "2026-07-12",
       "work_key": "1 14 e in no op symphony"
+    },
+    "suk:symphony-no-2-in-c-minor": {
+      "composer_key": "josef suk",
+      "published": "2026-11-29",
+      "work_key": "2 27 asrael c in minor no op symphony"
     },
     "suk:tale-of-a-winter-s-evening": {
       "composer_key": "josef suk",

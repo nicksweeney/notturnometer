@@ -27316,6 +27316,11 @@
       "published": "2026-07-12",
       "work_key": "4 4 8 allegro c from in ma minor no no non op quartet string tanto"
     },
+    "beethoven:allegro-ma-non-tanto-from-string-2": {
+      "composer_key": "ludwig van beethoven",
+      "published": "2026-12-03",
+      "work_key": "18 4 4 allegro c from in ma minor no no non op quartet string tanto"
+    },
     "beethoven:andante-con-moto-allegro-vivace-from": {
       "composer_key": "ludwig van beethoven",
       "entity_id": 14201,
@@ -33722,6 +33727,11 @@
       "entity_id": 12256,
       "published": "2026-07-12",
       "work_key": "3 72 kuhler no o op wald"
+    },
+    "brahms:o-tod-o-tod-wie-bitter": {
+      "composer_key": "johannes brahms",
+      "published": "2026-12-03",
+      "work_key": "121 3 4 bist bitter du ernste from gesange no o o op tod tod wie"
     },
     "brahms:piano-concerto-no-1-in-d": {
       "composer_key": "johannes brahms",
@@ -112278,6 +112288,11 @@
       "entity_id": 6274,
       "published": "2026-07-12",
       "work_key": "3 4 d899 flat from g g impromptu impromptus in in no played"
+    },
+    "schubert:impromptu-no-4-in-a-flat": {
+      "composer_key": "franz schubert",
+      "published": "2026-12-03",
+      "work_key": "4 a flat impromptu in no"
     },
     "schubert:intermezzo-from-rosamunde": {
       "composer_key": "franz schubert",

@@ -2900,6 +2900,10 @@
       "composer_key": "david fennessy",
       "published": "2026-07-12"
     },
+    "david-gyula": {
+      "composer_key": "david gyula",
+      "published": "2026-12-04"
+    },
     "david-horne": {
       "composer_key": "david horne",
       "published": "2026-07-12"
@@ -60338,6 +60342,11 @@
       "entity_id": 55,
       "published": "2026-07-12",
       "work_key": "cassation wind"
+    },
+    "gyula:viola-concerto": {
+      "composer_key": "david gyula",
+      "published": "2026-12-04",
+      "work_key": "concerto viola"
     },
     "haapalainen:lemminkainen-overture": {
       "composer_key": "vaino haapalainen",

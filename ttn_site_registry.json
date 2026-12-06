@@ -21172,6 +21172,11 @@
       "published": "2026-07-12",
       "work_key": "caprice polish"
     },
+    "bacewicz:quartet-for-four-violins": {
+      "composer_key": "grazyna bacewicz",
+      "published": "2026-12-06",
+      "work_key": "4 for quartet violins"
+    },
     "bacewicz:quintet-for-flute-oboe-clarinet-bassoon": {
       "composer_key": "grazyna bacewicz",
       "entity_id": 8836,
@@ -102829,6 +102834,11 @@
       "entity_id": 14790,
       "published": "2026-07-12",
       "work_key": "1 a in minor no op posth sonata violin"
+    },
+    "ravel:violin-sonata-no-1-in-a-2": {
+      "composer_key": "maurice ravel",
+      "published": "2026-12-06",
+      "work_key": "1 105 a in minor no op sonata violin"
     },
     "ravel:violin-sonata-no-2-in-a": {
       "composer_key": "maurice ravel",

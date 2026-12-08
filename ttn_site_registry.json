@@ -89031,6 +89031,11 @@
       "published": "2026-07-12",
       "work_key": "\u00a7k457|allegro"
     },
+    "mozart:k457-4": {
+      "composer_key": "wolfgang amadeus mozart",
+      "published": "2026-12-08",
+      "work_key": "\u00a7k457|14,457|cminor"
+    },
     "mozart:k458": {
       "composer_key": "wolfgang amadeus mozart",
       "entity_id": 19835,
@@ -111121,6 +111126,11 @@
       "entity_id": 6453,
       "published": "2026-07-12",
       "work_key": "\u00a7d537|164,537|aminor"
+    },
+    "schubert:d537-2": {
+      "composer_key": "franz schubert",
+      "published": "2026-12-08",
+      "work_key": "\u00a7d537|4,537|aminor"
     },
     "schubert:d540": {
       "composer_key": "franz schubert",

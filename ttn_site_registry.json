@@ -37400,6 +37400,11 @@
       "published": "2026-07-12",
       "work_key": "amore che che cose desia di saper"
     },
+    "caccini:coro-delle-piante-incantate": {
+      "composer_key": "francesca caccini",
+      "published": "2026-12-13",
+      "work_key": "coro delle incantate piante"
+    },
     "caccini:excerpts-from-act-one-of-la": {
       "composer_key": "francesca caccini",
       "entity_id": 5600,
@@ -37429,6 +37434,16 @@
       "entity_id": 8577,
       "published": "2026-07-12",
       "work_key": "deh torna torna"
+    },
+    "caccini:tre-damigelle-from-la-liberazione-di": {
+      "composer_key": "francesca caccini",
+      "published": "2026-12-13",
+      "work_key": "dalcina dallisola damigelle di from la le liberazione ruggiero tre"
+    },
+    "caccini:tre-sirene": {
+      "composer_key": "francesca caccini",
+      "published": "2026-12-13",
+      "work_key": "le sirene tre"
     },
     "caccini:two-songs": {
       "composer_key": "giulio caccini",
@@ -54757,6 +54772,11 @@
       "entity_id": 8397,
       "published": "2026-07-12",
       "work_key": "amor cieco credio non ti"
+    },
+    "gastoldi:questa-dolce-sirena": {
+      "composer_key": "giovanni giacomo gastoldi",
+      "published": "2026-12-13",
+      "work_key": "dolce questa sirena"
     },
     "gaubert:repos-en-egypte": {
       "composer_key": "philippe gaubert",
@@ -79184,6 +79204,21 @@
       "published": "2026-07-12",
       "work_key": "6 a hieremiae lamentationes prophetae"
     },
+    "luzzaschi:aura-soave": {
+      "composer_key": "luzzasco luzzaschi",
+      "published": "2026-12-13",
+      "work_key": "aura soave"
+    },
+    "luzzaschi:ch-io-non-t-ami": {
+      "composer_key": "luzzasco luzzaschi",
+      "published": "2026-12-13",
+      "work_key": "chio non tami"
+    },
+    "luzzaschi:cor-mio-deh-non-languire": {
+      "composer_key": "luzzasco luzzaschi",
+      "published": "2026-12-13",
+      "work_key": "cor deh languire mio non"
+    },
     "luzzaschi:cor-mio-deh-non-languire-dear": {
       "composer_key": "luzzasco luzzaschi",
       "entity_id": 14429,
@@ -79195,6 +79230,26 @@
       "entity_id": 14431,
       "published": "2026-07-12",
       "work_key": "away cor dear deh do heart i languire mio non not prithee waste"
+    },
+    "luzzaschi:deh-vieni-ormai": {
+      "composer_key": "luzzasco luzzaschi",
+      "published": "2026-12-13",
+      "work_key": "deh ormai vieni"
+    },
+    "luzzaschi:io-mi-son-giovinetta": {
+      "composer_key": "luzzasco luzzaschi",
+      "published": "2026-12-13",
+      "work_key": "giovinetta io mi son"
+    },
+    "luzzaschi:non-sa-che-sia-dolore": {
+      "composer_key": "luzzasco luzzaschi",
+      "published": "2026-12-13",
+      "work_key": "che dolore non sa sia"
+    },
+    "luzzaschi:o-dolcezze-amarissime": {
+      "composer_key": "luzzasco luzzaschi",
+      "published": "2026-12-13",
+      "work_key": "amarissime dolcezze o"
     },
     "luzzaschi:o-primavera": {
       "composer_key": "luzzasco luzzaschi",
@@ -79213,6 +79268,26 @@
       "entity_id": 14430,
       "published": "2026-07-12",
       "work_key": "and and bc damore dolcezze for o o primavera solo soprano"
+    },
+    "luzzaschi:occhi-del-pianto-mio": {
+      "composer_key": "luzzasco luzzaschi",
+      "published": "2026-12-13",
+      "work_key": "del mio occhi pianto"
+    },
+    "luzzaschi:stral-pugente": {
+      "composer_key": "luzzasco luzzaschi",
+      "published": "2026-12-13",
+      "work_key": "pugente stral"
+    },
+    "luzzaschi:t-amo-mia-vita": {
+      "composer_key": "luzzasco luzzaschi",
+      "published": "2026-12-13",
+      "work_key": "mia tamo vita"
+    },
+    "luzzaschi:troppo-ben-puo": {
+      "composer_key": "luzzasco luzzaschi",
+      "published": "2026-12-13",
+      "work_key": "ben puo troppo"
     },
     "lyadov:baba-yaga-kikimora-from-the-apocalypse": {
       "composer_key": "anatol lyadov",
@@ -80950,6 +81025,11 @@
       "published": "2026-07-12",
       "work_key": "chaconne courantes for harpsichord i/ii prelude sarabande"
     },
+    "marenzio:belle-ne-fe-natura-from-la": {
+      "composer_key": "luca marenzio",
+      "published": "2026-12-13",
+      "work_key": "belle fe from la natura ne pellegrina"
+    },
     "marenzio:com-e-dolce-il-gioire-o": {
       "composer_key": "luca marenzio",
       "entity_id": 13938,
@@ -82513,6 +82593,11 @@
       "entity_id": 15546,
       "published": "2026-07-12",
       "work_key": "39 5 forgotten from melodies no op piano sonata tragica"
+    },
+    "medtner:twilight-8-poems-op-24-no": {
+      "composer_key": "nikolai karlovich medtner",
+      "published": "2026-12-13",
+      "work_key": "24 4 8 no op poems twilight"
     },
     "mehldau:improvisation-waltz-for-j-b": {
       "composer_key": "brad mehldau",
@@ -85630,6 +85715,11 @@
       "entity_id": 3865,
       "published": "2026-07-12",
       "work_key": "clorinda combattimento di e il tancredi"
+    },
+    "monteverdi:come-dolce-hoggi-l-auretta": {
+      "composer_key": "claudio monteverdi",
+      "published": "2026-12-13",
+      "work_key": "come dolce hoggi lauretta"
     },
     "monteverdi:confitebor-tibi-domine": {
       "composer_key": "claudio monteverdi",
@@ -105344,6 +105434,11 @@
       "entity_id": 14406,
       "published": "2026-07-12",
       "work_key": "2 for holy in la oratorio oratorio parts per santa settimana week"
+    },
+    "rossi:passacaglia": {
+      "composer_key": "luigi rossi",
+      "published": "2026-12-13",
+      "work_key": "passacaglia"
     },
     "rossi:rimanti-in-pace-for-5-voices": {
       "composer_key": "salamone rossi",

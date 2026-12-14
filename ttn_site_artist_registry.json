@@ -6655,6 +6655,11 @@
       "mbid": "29561415-1e42-4f3f-b459-e73660587b45",
       "minted": "2026-07-18"
     },
+    "katia-labeque": {
+      "display_at_mint": "Katia Lab\u00e8que",
+      "mbid": "3484fb2e-723e-4e12-97a6-6be69aa7bd7d",
+      "minted": "2026-12-14"
+    },
     "katrine-oigaard": {
       "display_at_mint": "Katrine \u00d8igaard",
       "mbid": "0c3da87b-074a-4163-9fcc-ed0ce793443c",
@@ -7999,6 +8004,11 @@
       "display_at_mint": "Marieke Steenhoek",
       "mbid": "35f6d4a4-b9fa-48c8-aac4-14853a8e182b",
       "minted": "2026-07-17"
+    },
+    "marielle-labeque": {
+      "display_at_mint": "Marielle Lab\u00e8que",
+      "mbid": "63601f6e-a411-4ce5-af09-fd88b7c08fb2",
+      "minted": "2026-12-14"
     },
     "mariinsky-orchestra": {
       "display_at_mint": "Mariinsky Orchestra",

@@ -4088,6 +4088,10 @@
       "composer_key": "francesco soriano",
       "published": "2026-07-12"
     },
+    "francesco-sponga-usper": {
+      "composer_key": "francesco sponga usper",
+      "published": "2026-12-17"
+    },
     "francesco-usper": {
       "composer_key": "francesco usper",
       "published": "2026-07-12"
@@ -12655,6 +12659,10 @@
     "tomaso-antonio-vitali": {
       "composer_key": "tomaso antonio vitali",
       "published": "2026-07-12"
+    },
+    "tomaso-cecchini": {
+      "composer_key": "tomaso cecchini",
+      "published": "2026-12-17"
     },
     "tomaso-giovanni-albinoni": {
       "composer_key": "tomaso giovanni albinoni",
@@ -38877,6 +38885,11 @@
       "entity_id": 1459,
       "published": "2026-07-12",
       "work_key": "pastora socorreme"
+    },
+    "cecchini:vezzosette-mie-nimfe-madrigal-for-satb": {
+      "composer_key": "tomaso cecchini",
+      "published": "2026-12-17",
+      "work_key": "1617 and basso chorus continuo for madrigal mie nimfe satb venice vezzosette"
     },
     "cederberg-orreteg:elements-fragments": {
       "composer_key": "anna cederberg-orreteg",
@@ -100925,6 +100938,11 @@
       "published": "2026-07-12",
       "work_key": "a flat in of polka vr"
     },
+    "rachmaninov:prelude-for-piano-in-b-minor": {
+      "composer_key": "sergey rachmaninov",
+      "published": "2026-12-17",
+      "work_key": "10 32 b in minor no op prelude"
+    },
     "rachmaninov:prelude-in-bb-major-op-23": {
       "composer_key": "sergey rachmaninov",
       "entity_id": 17827,
@@ -127815,6 +127833,11 @@
       "published": "2026-07-12",
       "work_key": "lacrimosa"
     },
+    "usper:2-madrigals-o-se-torna-il": {
+      "composer_key": "francesco sponga usper",
+      "published": "2026-12-17",
+      "work_key": "2 dona havete il madrigals mio nel o se sole torna viso"
+    },
     "usper:sonata-a-8": {
       "composer_key": "francesco usper",
       "entity_id": 5699,
@@ -135968,6 +135991,11 @@
       "entity_id": 5248,
       "published": "2026-07-12",
       "work_key": "2 27 allegro from furies furioso les no op sonata violin"
+    },
+    "ysaye:furies-from-sonata-no-2-for": {
+      "composer_key": "eugene ysaye",
+      "published": "2026-12-17",
+      "work_key": "2 for from furies les no solo sonata violin"
     },
     "ysaye:l-aurore-from-sonata-no-5": {
       "composer_key": "eugene ysaye",

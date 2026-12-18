@@ -9570,6 +9570,11 @@
       "mbid": "1cd6a0bc-ebfe-493f-99f2-b263714ab4fc",
       "minted": "2026-07-18"
     },
+    "owain-park": {
+      "display_at_mint": "Owain Park",
+      "mbid": "1ddff8ae-1e86-45f4-bd33-c0efd9c8cf8a",
+      "minted": "2026-12-18"
+    },
     "owen-dennis": {
       "display_at_mint": "Owen Dennis",
       "mbid": "8ea9d67a-7a08-4b3e-9b58-778448f446bf",
@@ -12034,6 +12039,11 @@
       "display_at_mint": "The Festival Brass & Winds",
       "mbid": "1357df31-66b5-4373-84ab-d12e3251705b",
       "minted": "2026-07-17"
+    },
+    "the-gesualdo-six": {
+      "display_at_mint": "The Gesualdo Six",
+      "mbid": "e3823878-e94b-4d58-8c4c-4f28a0d82123",
+      "minted": "2026-12-18"
     },
     "the-hertz-trio": {
       "display_at_mint": "The Hertz Trio",

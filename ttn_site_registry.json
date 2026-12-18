@@ -7032,6 +7032,10 @@
       "composer_key": "joan tower",
       "published": "2026-07-12"
     },
+    "joanna-marsh": {
+      "composer_key": "joanna marsh",
+      "published": "2026-12-18"
+    },
     "joaquim-homs": {
       "composer_key": "joaquim homs",
       "published": "2026-07-12"
@@ -8355,6 +8359,10 @@
     "kenneth-young": {
       "composer_key": "kenneth young",
       "published": "2026-07-12"
+    },
+    "kerensa-briggs": {
+      "composer_key": "kerensa briggs",
+      "published": "2026-12-18"
     },
     "kerjanc-lucijan-marija": {
       "composer_key": "?kerjanc lucijan marija",
@@ -10512,6 +10520,10 @@
       "composer_key": "outi tarkiainen",
       "published": "2026-07-12"
     },
+    "owain-park": {
+      "composer_key": "owain park",
+      "published": "2026-12-18"
+    },
     "pablo-bruna": {
       "composer_key": "pablo bruna",
       "published": "2026-07-12"
@@ -10611,6 +10623,10 @@
     "pau-pablo-casals": {
       "composer_key": "pablo casals",
       "published": "2026-07-12"
+    },
+    "paul-comeau": {
+      "composer_key": "paul comeau",
+      "published": "2026-12-18"
     },
     "paul-constantinescu": {
       "composer_key": "paul constantinescu",
@@ -12284,6 +12300,10 @@
       "composer_key": "sullivan sir arthur",
       "published": "2026-07-12"
     },
+    "sulpitia-cesis": {
+      "composer_key": "sulpitia cesis",
+      "published": "2026-12-18"
+    },
     "sultan-selim-iii": {
       "composer_key": "sultan selim iii",
       "published": "2026-07-12"
@@ -13719,6 +13739,10 @@
     "walter-gieseking": {
       "composer_key": "walter gieseking",
       "published": "2026-07-12"
+    },
+    "walter-lambe": {
+      "composer_key": "walter lambe",
+      "published": "2026-12-18"
     },
     "walter-piston": {
       "composer_key": "walter piston",
@@ -18604,6 +18628,11 @@
       "entity_id": 886,
       "published": "2026-07-12",
       "work_key": "afiladas aquella corten cristo de diferencias espadas las sobre vacas voz"
+    },
+    "anon:coventry-carol": {
+      "composer_key": "anonymous",
+      "published": "2026-12-18",
+      "work_key": "carol coventry"
     },
     "anon:dance-for-fiddle": {
       "composer_key": "anonymous",
@@ -31076,6 +31105,11 @@
       "published": "2026-07-12",
       "work_key": "clarissima mater o respond"
     },
+    "bingen:o-virtus-sapientie": {
+      "composer_key": "hildegard of bingen",
+      "published": "2026-12-18",
+      "work_key": "o sapientie virtus"
+    },
     "bingen:o-vis-aeternitatis-responsorium-for": {
       "composer_key": "hildegard of bingen",
       "entity_id": 9693,
@@ -34610,6 +34644,11 @@
       "entity_id": 5935,
       "published": "2026-07-12",
       "work_key": "1 3 miniatures no russe set valse"
+    },
+    "briggs:tender-shoot": {
+      "composer_key": "kerensa briggs",
+      "published": "2026-12-18",
+      "work_key": "a shoot tender"
     },
     "brise:improvisation-on-la-monica": {
       "composer_key": "le concert brise",
@@ -39076,6 +39115,11 @@
       "published": "2026-07-12",
       "work_key": "pensieri tre"
     },
+    "cesis:ecce-ego-johannes-vidi": {
+      "composer_key": "sulpitia cesis",
+      "published": "2026-12-18",
+      "work_key": "ecce ego johannes vidi"
+    },
     "cesti:alidoro-s-aria-qual-profondo-letargo": {
       "composer_key": "antonio cesti",
       "entity_id": 1461,
@@ -42122,6 +42166,11 @@
       "entity_id": 8086,
       "published": "2026-07-12",
       "work_key": "axion"
+    },
+    "comeau:lux-mundi": {
+      "composer_key": "paul comeau",
+      "published": "2026-12-18",
+      "work_key": "lux mundi"
     },
     "compere:quis-numerare-queat-da-pacem-motet": {
       "composer_key": "loyset compere",
@@ -53137,6 +53186,11 @@
       "published": "2026-07-12",
       "work_key": "forgiveness machine the"
     },
+    "frances-hoad:promised-light-of-life": {
+      "composer_key": "cheryl frances-hoad",
+      "published": "2026-12-18",
+      "work_key": "life light of promised the"
+    },
     "frances-hoad:rita-the-pirate-from-the-thought": {
       "composer_key": "cheryl frances-hoad",
       "entity_id": 3435,
@@ -63854,6 +63908,11 @@
       "entity_id": 12097,
       "published": "2026-07-12",
       "work_key": "50 concert g grand in op"
+    },
+    "hassler:verbum-caro-factum-est": {
+      "composer_key": "hans leo hassler",
+      "published": "2026-12-18",
+      "work_key": "caro est factum verbum"
     },
     "hastings:hypatia-incidental-music-1892": {
       "composer_key": "hubert parry",
@@ -74713,6 +74772,11 @@
       "published": "2026-07-12",
       "work_key": "nightingale ragtime"
     },
+    "lambe:nesciens-mater": {
+      "composer_key": "walter lambe",
+      "published": "2026-12-18",
+      "work_key": "mater nesciens"
+    },
     "lambert:air-de-cour-vos-mepris-chaque": {
       "composer_key": "michel lambert",
       "entity_id": 15071,
@@ -81287,6 +81351,11 @@
       "entity_id": 5587,
       "published": "2026-07-12",
       "work_key": "flores lamoros mabellis pessamens sur tant"
+    },
+    "marsh:evergreen": {
+      "composer_key": "joanna marsh",
+      "published": "2026-12-18",
+      "work_key": "evergreen"
     },
     "marshall:improvisation": {
       "composer_key": "wayne marshall",
@@ -92136,6 +92205,11 @@
       "published": "2026-07-12",
       "work_key": "schottische"
     },
+    "nordqvist:jul-jul-stralande-jul": {
+      "composer_key": "gustaf nordqvist",
+      "published": "2026-12-18",
+      "work_key": "jul jul jul stralande"
+    },
     "nordqvist:jul-jul-stralande-jul-christmas": {
       "composer_key": "gustaf nordqvist",
       "entity_id": 8938,
@@ -94907,6 +94981,11 @@
       "entity_id": 14621,
       "published": "2026-07-12",
       "work_key": "e flat in sicilienne"
+    },
+    "park:i-wonder-as-i-wander": {
+      "composer_key": "owain park",
+      "published": "2026-12-18",
+      "work_key": "as i i wander wonder"
     },
     "parker:northern-ballad-1899": {
       "composer_key": "horatio parker",
@@ -102057,6 +102136,11 @@
       "published": "2026-07-12",
       "work_key": "oxen"
     },
+    "rathbone:oxen-2": {
+      "composer_key": "jonathan rathbone",
+      "published": "2026-12-18",
+      "work_key": "oxen the"
+    },
     "rathgeber:aufforderung-zur-freude-rathgeber-die": {
       "composer_key": "johann valentin rathgeber",
       "entity_id": 12091,
@@ -106651,6 +106735,11 @@
       "entity_id": 18507,
       "published": "2026-07-12",
       "work_key": "carol german still still still"
+    },
+    "rutter:wexford-carol": {
+      "composer_key": "john rutter",
+      "published": "2026-12-18",
+      "work_key": "carol the wexford"
     },
     "ruyneman:sonatine-pour-le-piano": {
       "composer_key": "daniel ruyneman",
@@ -122895,6 +122984,11 @@
       "published": "2026-07-12",
       "work_key": "all god grace grant praise thee to us"
     },
+    "tallis:audivi-vocem": {
+      "composer_key": "thomas tallis",
+      "published": "2026-12-18",
+      "work_key": "audivi vocem"
+    },
     "tallis:gaude-gloriosa-dei-mater": {
       "composer_key": "thomas tallis",
       "entity_id": 18329,
@@ -126968,6 +127062,11 @@
       "published": "2026-07-12",
       "work_key": "astri astri mi"
     },
+    "traditional:away-in-a-manger": {
+      "composer_key": "traditional",
+      "published": "2026-12-18",
+      "work_key": "a away in manger"
+    },
     "traditional:bride-s-dance-traditional-hungarian": {
       "composer_key": "traditional",
       "entity_id": 18562,
@@ -127032,6 +127131,11 @@
       "entity_id": 18551,
       "published": "2026-07-12",
       "work_key": "alltid ever folksong heart hjerte is mitt my present vanker"
+    },
+    "traditional:gaudete": {
+      "composer_key": "traditional",
+      "published": "2026-12-18",
+      "work_key": "gaudete"
     },
     "traditional:hei-buzau-buzau": {
       "composer_key": "traditional",
@@ -135440,6 +135544,11 @@
       "entity_id": 16681,
       "published": "2026-07-12",
       "work_key": "and chorus for orchestra region the toward unknown"
+    },
+    "williams:truth-sent-from-above": {
+      "composer_key": "ralph vaughan williams",
+      "published": "2026-12-18",
+      "work_key": "above from sent the truth"
     },
     "williams:variations-for-brass-band": {
       "composer_key": "ralph vaughan williams",

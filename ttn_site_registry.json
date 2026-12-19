@@ -68282,6 +68282,11 @@
       "published": "2026-07-12",
       "work_key": "br\ufffdves pi\ufffdces trois"
     },
+    "ibert:trois-pieces-breves-1-allegro-2": {
+      "composer_key": "jacques ibert",
+      "published": "2026-12-19",
+      "work_key": "1 2 3 allegro allegro andante assez breves lent pieces scherzando trois"
+    },
     "ibert:trois-pieces-breves-for-wind-quintet": {
       "composer_key": "jacques ibert",
       "entity_id": 10271,
@@ -104862,6 +104867,11 @@
       "published": "2026-07-12",
       "work_key": "12 clavichord e for ib236 in minor no sonata suite"
     },
+    "roman:suite-sonata-for-clavichord-no-12-2": {
+      "composer_key": "johan helmich roman",
+      "published": "2026-12-19",
+      "work_key": "12 clavichord e for in minor no sonata suite"
+    },
     "roman:suite-sonata-no-11-in-f": {
       "composer_key": "johan helmich roman",
       "entity_id": 11033,
@@ -136561,6 +136571,11 @@
       "entity_id": 10411,
       "published": "2026-07-12",
       "work_key": "domini missa nativitatis zwv8"
+    },
+    "zelenka:missa-nativitatis-domini-zwv-8-2": {
+      "composer_key": "jan dismas zelenka",
+      "published": "2026-12-19",
+      "work_key": "8 domini missa nativitatis zwv"
     },
     "zelenka:o-magnum-mysterium-moteto-pro-nativitate": {
       "composer_key": "jan dismas zelenka",

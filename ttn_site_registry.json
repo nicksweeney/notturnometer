@@ -49829,6 +49829,11 @@
       "published": "2026-07-12",
       "work_key": "24 3 d in no op piano sonata"
     },
+    "enescu:poeme-roumain-op-1": {
+      "composer_key": "george enescu",
+      "published": "2026-12-20",
+      "work_key": "1 op poeme roumain"
+    },
     "enescu:prelude-a-l-unisson-from-orchestral": {
       "composer_key": "george enescu",
       "entity_id": 7463,

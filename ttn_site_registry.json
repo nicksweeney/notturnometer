@@ -113345,6 +113345,11 @@
       "published": "2026-07-12",
       "work_key": "fae sonata"
     },
+    "schumann:f-a-e-sonata-2": {
+      "composer_key": "robert schumann",
+      "published": "2026-12-23",
+      "work_key": "a e f sonata"
+    },
     "schumann:fairy-tales-op-132": {
       "composer_key": "robert schumann",
       "entity_id": 17206,

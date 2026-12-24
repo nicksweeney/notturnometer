@@ -6568,6 +6568,10 @@
       "composer_key": "james kimo williams",
       "published": "2026-07-12"
     },
+    "james-lord-pierpont": {
+      "composer_key": "james lord pierpont",
+      "published": "2026-12-24"
+    },
     "james-macmillan": {
       "composer_key": "james macmillan",
       "published": "2026-07-12"
@@ -33318,6 +33322,11 @@
       "published": "2026-07-12",
       "work_key": "105 4 auf dem kirchhofe no op"
     },
+    "brahms:ave-maria": {
+      "composer_key": "johannes brahms",
+      "published": "2026-12-24",
+      "work_key": "ave maria"
+    },
     "brahms:begrabnisgesang-op-13": {
       "composer_key": "johannes brahms",
       "entity_id": 12205,
@@ -49369,6 +49378,11 @@
       "published": "2026-07-12",
       "work_key": "87 op severn suite the"
     },
+    "elgar:snow-op-26-1": {
+      "composer_key": "edward elgar",
+      "published": "2026-12-24",
+      "work_key": "1 26 no op snow the"
+    },
     "elgar:soliloquy-from-unfinished-suite-1930": {
       "composer_key": "edward elgar",
       "entity_id": 4784,
@@ -55132,6 +55146,16 @@
       "published": "2026-07-12",
       "work_key": "are can die free frei gedanken guess sind them? thoughts who"
     },
+    "german:kommet-ihr-hirten": {
+      "composer_key": "traditional german",
+      "published": "2026-12-24",
+      "work_key": "hirten ihr kommet"
+    },
+    "german:maria-durch-ein-dornwald-ging": {
+      "composer_key": "traditional german",
+      "published": "2026-12-24",
+      "work_key": "dornwald durch ein ging maria"
+    },
     "german:nar-juldagsmorgon-glimmar-when": {
       "composer_key": "traditional german",
       "entity_id": 18717,
@@ -55143,6 +55167,11 @@
       "entity_id": 18719,
       "published": "2026-07-12",
       "work_key": "still still still"
+    },
+    "german:still-weil-s-kindlein-schlafen-will": {
+      "composer_key": "traditional german",
+      "published": "2026-12-24",
+      "work_key": "kindlein schlafen still weils will"
     },
     "german:summer-harvest-dance-from-the-seasons": {
       "composer_key": "edward german",
@@ -56063,6 +56092,11 @@
       "entity_id": 9153,
       "published": "2026-07-12",
       "work_key": "biens de plaine tous"
+    },
+    "gjeilo:festival-gloria": {
+      "composer_key": "ola gjeilo",
+      "published": "2026-12-24",
+      "work_key": "festival gloria"
     },
     "gjeilo:northern-lights-2008": {
       "composer_key": "ola gjeilo",
@@ -58616,6 +58650,11 @@
       "entity_id": 4967,
       "published": "2026-07-12",
       "work_key": "1 2 c danzas espanolas from in minor no oriental set"
+    },
+    "granados:no-2-oriental-in-c-minor-2": {
+      "composer_key": "enrique granados",
+      "published": "2026-12-24",
+      "work_key": "2 c in minor no oriental"
     },
     "granados:piano-quintet-in-g-flat-major": {
       "composer_key": "enrique granados",
@@ -63212,6 +63251,11 @@
       "entity_id": 7784,
       "published": "2026-07-12",
       "work_key": "dich freue tochter zion"
+    },
+    "handel:tochter-zion-freue-dich-from-the": {
+      "composer_key": "george frideric handel",
+      "published": "2026-12-24",
+      "work_key": "dich freue from judas maccabeus oratorio the tochter zion"
     },
     "handel:tornami-a-vagheggiar-act-i-scene": {
       "composer_key": "george frideric handel",
@@ -67962,6 +68006,11 @@
       "entity_id": 4957,
       "published": "2026-07-12",
       "work_key": "and gretel hansel overture"
+    },
+    "humperdinck:three-christmas-songs": {
+      "composer_key": "engelbert humperdinck",
+      "published": "2026-12-24",
+      "work_key": "3 christmas songs"
     },
     "humperdinck:weihnachten-leise-weht-s-durch-alle": {
       "composer_key": "engelbert humperdinck",
@@ -84143,6 +84192,11 @@
       "published": "2026-07-12",
       "work_key": "appel aux canyons des etoiles from interstellaire"
     },
+    "messiaen:baiser-de-l-enfant-jesus-from": {
+      "composer_key": "olivier messiaen",
+      "published": "2026-12-24",
+      "work_key": "baiser de from jesus jesus le lenfant lenfant regards sur vingt"
+    },
     "messiaen:baiser-de-l-enfant-jesus-vingt": {
       "composer_key": "olivier messiaen",
       "entity_id": 15660,
@@ -96935,6 +96989,11 @@
       "entity_id": 7116,
       "published": "2026-07-12",
       "work_key": "1 29 3 for no op organ pieces prelude"
+    },
+    "pierpont:jingle-bells-medley": {
+      "composer_key": "james lord pierpont",
+      "published": "2026-12-24",
+      "work_key": "bells jingle medley"
     },
     "pierri:variation-on-a-theme-by-maria": {
       "composer_key": "alvaro pierri",
@@ -127173,6 +127232,11 @@
       "entity_id": 18758,
       "published": "2026-07-12",
       "work_key": "der im in krippe stall"
+    },
+    "traditional:improvisation-on-silent-night": {
+      "composer_key": "traditional",
+      "published": "2026-12-24",
+      "work_key": "improvisation night on silent"
     },
     "traditional:improvisation-on-the-armenian-folk-tune": {
       "composer_key": "traditional",

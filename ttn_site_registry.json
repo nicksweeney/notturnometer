@@ -204,6 +204,10 @@
       "composer_key": "ahti sonninen",
       "published": "2026-07-12"
     },
+    "aino-peltomaa": {
+      "composer_key": "aino peltomaa",
+      "published": "2026-12-25"
+    },
     "ake-malmfors": {
       "composer_key": "ake malmfors",
       "published": "2026-07-12"
@@ -1039,6 +1043,10 @@
     "anonymous-tobie-miller": {
       "composer_key": "anonymous and tobie miller",
       "published": "2026-07-12"
+    },
+    "anonymous-trad-finland": {
+      "composer_key": "anonymous trad finland",
+      "published": "2026-12-25"
     },
     "anonymous-transcr-christian-gregor": {
       "composer_key": "anonymous transcr christian gregor",
@@ -11604,6 +11612,10 @@
       "composer_key": "rondo",
       "published": "2026-07-12"
     },
+    "roque-ceruti": {
+      "composer_key": "roque ceruti",
+      "published": "2026-12-25"
+    },
     "rory-wainwright-johnston": {
       "composer_key": "rory wainwright johnston",
       "published": "2026-07-12"
@@ -12839,6 +12851,10 @@
     "trad-english-folksong": {
       "composer_key": "trad english folksong",
       "published": "2026-07-12"
+    },
+    "trad-finland-anonymous": {
+      "composer_key": "trad finland anonymous",
+      "published": "2026-12-25"
     },
     "trad-france": {
       "composer_key": "trad france",
@@ -18764,6 +18780,11 @@
       "published": "2026-07-12",
       "work_key": "4 colomba eleison fielle in kyrie parts senza"
     },
+    "anon:mary-s-dream": {
+      "composer_key": "anonymous",
+      "published": "2026-12-25",
+      "work_key": "dream marys"
+    },
     "anon:mein-junges-leben-hat-ein-end": {
       "composer_key": "anonymous",
       "entity_id": 1008,
@@ -19595,6 +19616,11 @@
       "entity_id": 1010,
       "published": "2026-07-12",
       "work_key": "episode lundum"
+    },
+    "anonymous:luojan-virsi-runo-song-trina-caeli": {
+      "composer_key": "trad finland anonymous",
+      "published": "2026-12-25",
+      "work_key": "caeli hierarchia luojan runo song trina virsi"
     },
     "anonymous:lytaniae-lacrymosae": {
       "composer_key": "anonymous",
@@ -39094,6 +39120,11 @@
       "published": "2026-11-14",
       "work_key": "3 60 bach from fuga fugen g in minor no op sechs uber"
     },
+    "ceruti:segun-veo-el-aparato-xacara-for": {
+      "composer_key": "roque ceruti",
+      "published": "2026-12-25",
+      "work_key": "aparato christmas el for segun veo xacara"
+    },
     "cervantes:excerpt-from-danzas-cubanas": {
       "composer_key": "ignacio cervantes",
       "entity_id": 9807,
@@ -52003,6 +52034,11 @@
       "entity_id": 18707,
       "published": "2026-07-12",
       "work_key": "folk song"
+    },
+    "finland:salve-regina-alma-redemptoris-mater": {
+      "composer_key": "anonymous trad finland",
+      "published": "2026-12-25",
+      "work_key": "alma caro cetus est factum fidelium gaude ilmestyspaivan maarian mater redemptoris regina runosavelma salve suistamosta verbum virsi"
     },
     "finnish:antin-mikko": {
       "composer_key": "traditional finnish",
@@ -95833,6 +95869,11 @@
       "entity_id": 4430,
       "published": "2026-07-12",
       "work_key": "chiaccona courante in la partite pellegrini per piccinini variate x"
+    },
+    "peltomaa:let-all-the-children-sing": {
+      "composer_key": "aino peltomaa",
+      "published": "2026-12-25",
+      "work_key": "all children let sing! the"
     },
     "penderecki:adagio-from-symphony-no-3": {
       "composer_key": "krzysztof penderecki",

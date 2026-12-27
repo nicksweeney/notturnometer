@@ -23121,6 +23121,11 @@
       "published": "2026-07-12",
       "work_key": "\u00a7bwv711|711|"
     },
+    "bach:bwv721": {
+      "composer_key": "johann sebastian bach",
+      "published": "2026-12-27",
+      "work_key": "\u00a7bwv721|721|"
+    },
     "bach:bwv727": {
       "composer_key": "johann sebastian bach",
       "entity_id": 11914,
@@ -23276,6 +23281,11 @@
       "entity_id": 11937,
       "published": "2026-07-12",
       "work_key": "\u00a7bwv826|sarabande"
+    },
+    "bach:bwv826-3": {
+      "composer_key": "johann sebastian bach",
+      "published": "2026-12-27",
+      "work_key": "\u00a7bwv826|2,826|cminor"
     },
     "bach:bwv827": {
       "composer_key": "johann sebastian bach",
@@ -23990,6 +24000,11 @@
       "published": "2026-07-12",
       "work_key": "2 874 881 bwv clavier excerpts from tempered the vol well"
     },
+    "bach:excerpts-from-the-well-tempered-clavier-2": {
+      "composer_key": "johann sebastian bach",
+      "published": "2026-12-27",
+      "work_key": "2 book clavier excerpts from tempered the well"
+    },
     "bach:fantasia-and-unfinished-fugue-in-c": {
       "composer_key": "johann sebastian bach",
       "entity_id": 11614,
@@ -24313,6 +24328,11 @@
       "entity_id": 11171,
       "published": "2026-07-12",
       "work_key": "1 6 concerto d in keyboard no op"
+    },
+    "bach:keyboard-sonata-in-a-op-17": {
+      "composer_key": "johann christian bach",
+      "published": "2026-12-27",
+      "work_key": "17 5 a in keyboard no op sonata"
     },
     "bach:klopstocks-morgengesang-am": {
       "composer_key": "carl philipp emanuel bach",
@@ -25238,11 +25258,21 @@
       "published": "2026-07-12",
       "work_key": "\u00a7wq117|117,30|"
     },
+    "bach:wq117-2": {
+      "composer_key": "carl philipp emanuel bach",
+      "published": "2026-12-27",
+      "work_key": "\u00a7wq117|117,27,95|"
+    },
     "bach:wq118-3": {
       "composer_key": "carl philipp emanuel bach",
       "entity_id": 3047,
       "published": "2026-07-12",
       "work_key": "\u00a7wq118|118,5|c"
+    },
+    "bach:wq118-4": {
+      "composer_key": "carl philipp emanuel bach",
+      "published": "2026-12-27",
+      "work_key": "\u00a7wq118|118,12,263|"
     },
     "bach:wq119": {
       "composer_key": "carl philipp emanuel bach",
@@ -25585,6 +25615,11 @@
       "entity_id": 3104,
       "published": "2026-07-12",
       "work_key": "\u00a7wq57|2,57|aminor"
+    },
+    "bach:wq57-2": {
+      "composer_key": "carl philipp emanuel bach",
+      "published": "2026-12-27",
+      "work_key": "\u00a7wq57|271,3,57|g"
     },
     "bach:wq59": {
       "composer_key": "carl philipp emanuel bach",
@@ -74028,6 +74063,11 @@
       "published": "2026-07-12",
       "work_key": "3 and e in minuet no partita prelude"
     },
+    "kuhnau:sonata-no-4-der-kranke-und": {
+      "composer_key": "johann kuhnau",
+      "published": "2026-12-27",
+      "work_key": "4 and der gesunde hiskias kranke no sonata wieder"
+    },
     "kuhnau:tristis-est-anima-mea": {
       "composer_key": "johann kuhnau",
       "entity_id": 11360,
@@ -81190,6 +81230,11 @@
       "entity_id": 240,
       "published": "2026-07-12",
       "work_key": "concerto d in minor oboe"
+    },
+    "marchand:excerpts-from-premier-livre-de-pieces": {
+      "composer_key": "louis marchand",
+      "published": "2026-12-27",
+      "work_key": "clavecin de de excerpts from livre pieces premier"
     },
     "marchand:prelude-courantes-i-ii-sarabande": {
       "composer_key": "louis marchand",
@@ -101711,6 +101756,11 @@
       "entity_id": 10856,
       "published": "2026-07-12",
       "work_key": "de dorgue excerpts from livre monsieur rameau"
+    },
+    "rameau:excerpts-from-pieces-de-clavecin": {
+      "composer_key": "jean-philippe rameau",
+      "published": "2026-12-27",
+      "work_key": "clavecin de excerpts from pieces"
     },
     "rameau:excerpts-from-the-suite-from-les": {
       "composer_key": "jean-philippe rameau",

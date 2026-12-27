@@ -2875,6 +2875,11 @@
       "mbid": "71f104fa-6de1-4bf6-8c2c-19f076522840",
       "minted": "2026-07-17"
     },
+    "david-hurley": {
+      "display_at_mint": "David Hurley",
+      "mbid": "6fdb98dc-a77f-417c-8d79-24f6e7faf404",
+      "minted": "2026-12-27"
+    },
     "david-kadouch": {
       "display_at_mint": "David Kadouch",
       "mbid": "b494c3cc-1b9e-4c8f-913f-9c994ce8a15b",
@@ -6779,6 +6784,11 @@
       "display_at_mint": "Kirill Kondrashin",
       "mbid": "ca668bdc-b289-4ca9-b4d2-5a20ff057fb5",
       "minted": "2026-07-18"
+    },
+    "kit-armstrong": {
+      "display_at_mint": "Kit Armstrong",
+      "mbid": "436d148a-6298-46e7-9960-cf459f8b6145",
+      "minted": "2026-12-27"
     },
     "kitchener-waterloo-symphony": {
       "display_at_mint": "Kitchener\u2010Waterloo Symphony",

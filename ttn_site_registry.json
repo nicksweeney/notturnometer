@@ -39446,6 +39446,11 @@
       "published": "2026-07-12",
       "work_key": "107 and concertino flute for op orchestra"
     },
+    "chaminade:concertino-in-d-op-107": {
+      "composer_key": "cecile chaminade",
+      "published": "2027-01-01",
+      "work_key": "107 concertino d in op"
+    },
     "chaminade:concertstuck-for-piano-and-orchestra-op": {
       "composer_key": "cecile chaminade",
       "entity_id": 3239,
@@ -48649,6 +48654,11 @@
       "entity_id": 1344,
       "published": "2026-07-12",
       "work_key": "15 72 c dance from in no op slavonic"
+    },
+    "dvorak:slavonic-dance-no-8-in-g": {
+      "composer_key": "antonin dvorak",
+      "published": "2027-01-01",
+      "work_key": "4 8 dance g in minor no op slavonic"
     },
     "dvorak:slavonic-dance-no-9-in-b": {
       "composer_key": "antonin dvorak",
@@ -58156,6 +58166,11 @@
       "entity_id": 3338,
       "published": "2026-07-12",
       "work_key": "and aria chaste demeure faust fausts pure salut"
+    },
+    "gounod:je-veux-vivre-juliette-s-aria": {
+      "composer_key": "charles gounod",
+      "published": "2027-01-01",
+      "work_key": "1 act and aria from je juliette juliettes of romeo veux vivre"
     },
     "gounod:juliet-asleep-from-romeo-et-juliette": {
       "composer_key": "charles gounod",
@@ -71812,6 +71827,11 @@
       "published": "2026-07-12",
       "work_key": "from galop masquerade suite"
     },
+    "khachaturian:galoppe-from-the-incidental-music-for": {
+      "composer_key": "aram khachaturian",
+      "published": "2027-01-01",
+      "work_key": "for from galoppe incidental masquerade music the"
+    },
     "khachaturian:gayane-ballet-suite-no-1": {
       "composer_key": "aram khachaturian",
       "entity_id": 1739,
@@ -71877,6 +71897,11 @@
       "entity_id": 1744,
       "published": "2026-07-12",
       "work_key": "46 concerto d in minor op violin"
+    },
+    "khachaturian:waltz-from-the-incidental-music-for": {
+      "composer_key": "aram khachaturian",
+      "published": "2027-01-01",
+      "work_key": "for from incidental masquerade music the waltz"
     },
     "khachaturian:waltz-masquerade-suite": {
       "composer_key": "aram khachaturian",
@@ -72512,6 +72537,11 @@
       "entity_id": 20057,
       "published": "2026-07-12",
       "work_key": "for intermezzo string trio"
+    },
+    "kodaly:intermezzo-from-suite-from-hary-janos": {
+      "composer_key": "zoltan kodaly",
+      "published": "2027-01-01",
+      "work_key": "15 from from hary intermezzo janos op suite"
     },
     "kodaly:jesus-and-the-traders": {
       "composer_key": "zoltan kodaly",
